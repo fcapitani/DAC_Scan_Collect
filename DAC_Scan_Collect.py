@@ -5,31 +5,12 @@ Created on Mon Jan 20 23:27:21 2025
 @author: capitani
 """
 import time
-import logging
 import init_HM
 from init_HM import write_read_serial
 import omnic_dde
 import matplotlib.pyplot as plt
 import numpy as np
 
-# =============================================================================
-# # create logger
-# logger = logging.getLogger('DAC centering:')
-# logger.setLevel(logging.DEBUG)
-# # create file handler which logs even debug messages
-# fh = logging.FileHandler('DAC_centering.log')
-# fh.setLevel(logging.DEBUG)
-# # create console handler with a higher log level
-# ch = logging.StreamHandler()
-# ch.setLevel(logging.INFO)
-# # create formatter and add it to the handlers
-# formatter = logging.Formatter('%(asctime)s\t%(name)s\t(%(levelname)s)\t:\t%(message)s')
-# fh.setFormatter(formatter)
-# ch.setFormatter(formatter)
-# # add the handlers to the logger
-# logger.addHandler(fh)
-# logger.addHandler(ch)
-# =============================================================================
 
 t_start = time.time()
 
@@ -178,12 +159,10 @@ def scan_grid(y_scan_size, z_scan_size, y_step, z_step):
 # MAIN
 # =============================================================================
 
-#logger.info('--- Init ---')
 ser_motors = init_HM.init_motors()
 app, main_w = init_HM.init_omnic()
 server, conversation = omnic_dde.start()
 
-#logger.info('--- Scan ---')
 y_values,z_values, peak_values, intensity_map = scan_grid(81,60,3,3)  # scan size in um, step in um
 
 print("Scan is over. Elapsed time = ", time.time() - t_start)
