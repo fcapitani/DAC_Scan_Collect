@@ -57,6 +57,7 @@ def collect_sample(conversation, title):
 
 def get_peak_area(conversation, base_start, region_start, base_end, region_end):
     command_area = '[CorrectedPeakArea %s %s %s %s]' % (str(base_start), str(region_start), str(base_end), str(region_end))
+    print('Calculating area with command:', command_area)
     conversation.Exec(command_area)
     area = conversation.Request("Display Area")
     area = round(float(area),2)

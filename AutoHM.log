@@ -116,3 +116,82 @@
 2025-06-12 18:15:01,266	autoHM:	(DEBUG)	:		PS90 found at COM8
 2025-06-12 18:15:01,266	autoHM:	(INFO)	:		Connected to COM8.
 2025-06-12 18:15:01,266	autoHM:	(INFO)	:		Connected to COM8.
+2025-11-19 19:08:21,363	autoHM:	(INFO)	:	--- Init ---
+2025-11-19 19:08:21,615	autoHM:	(INFO)	:	Searching for PS90 ...
+2025-11-19 19:08:21,638	autoHM:	(DEBUG)	:		Checking ...COM8
+2025-11-19 19:08:21,807	autoHM:	(DEBUG)	:		PS90 found at COM8
+2025-11-19 19:08:21,807	autoHM:	(INFO)	:		Connected to COM8.
+2025-11-19 19:10:31,084	autoHM:	(INFO)	:	--- Init ---
+2025-11-19 19:10:31,323	autoHM:	(INFO)	:	Searching for PS90 ...
+2025-11-19 19:10:31,347	autoHM:	(DEBUG)	:		Checking ...COM8
+2025-11-19 19:10:31,523	autoHM:	(DEBUG)	:		PS90 found at COM8
+2025-11-19 19:10:31,523	autoHM:	(INFO)	:		Connected to COM8.
+2025-11-19 19:23:32,536	autoHM:	(INFO)	:	--- Init ---
+2025-11-19 19:23:32,772	autoHM:	(INFO)	:	Searching for PS90 ...
+2025-11-19 19:23:32,796	autoHM:	(DEBUG)	:		Checking ...COM8
+2025-11-19 19:23:32,988	autoHM:	(DEBUG)	:		PS90 found at COM8
+2025-11-19 19:23:32,988	autoHM:	(INFO)	:		Connected to COM8.
+2025-11-19 19:25:49,488	autoHM:	(INFO)	:	--- Init ---
+2025-11-19 19:25:49,721	autoHM:	(INFO)	:	Searching for PS90 ...
+2025-11-19 19:25:49,744	autoHM:	(DEBUG)	:		Checking ...COM8
+2025-11-19 19:25:49,744	autoHM:	(ERROR)	:	*** Connection error. Make sure USB cable is connected.
+2025-11-19 19:25:54,854	autoHM:	(INFO)	:	--- Init ---
+2025-11-19 19:25:55,094	autoHM:	(INFO)	:	Searching for PS90 ...
+2025-11-19 19:25:55,118	autoHM:	(DEBUG)	:		Checking ...COM8
+2025-11-19 19:25:55,302	autoHM:	(DEBUG)	:		PS90 found at COM8
+2025-11-19 19:25:55,302	autoHM:	(INFO)	:		Connected to COM8.
+2025-11-19 19:36:12,711	autoHM:	(INFO)	:	--- Init ---
+2025-11-19 19:36:12,961	autoHM:	(INFO)	:	Searching for PS90 ...
+2025-11-19 19:36:12,995	autoHM:	(DEBUG)	:		Checking ...COM8
+2025-11-19 19:36:13,185	autoHM:	(DEBUG)	:		PS90 found at COM8
+2025-11-19 19:36:13,186	autoHM:	(INFO)	:		Connected to COM8.
+2025-11-21 20:25:27,293	autoHM:	(INFO)	:	--- Init ---
+2025-11-21 20:25:27,535	autoHM:	(INFO)	:	Searching for PS90 ...
+2025-11-21 20:25:27,551	autoHM:	(DEBUG)	:		Checking ...COM8
+2025-11-21 20:25:27,740	autoHM:	(DEBUG)	:		PS90 found at COM8
+2025-11-21 20:25:27,740	autoHM:	(INFO)	:		Connected to COM8.
+2025-11-21 20:28:48,157	autoHM:	(INFO)	:	--- Init ---
+2025-11-21 20:28:48,391	autoHM:	(INFO)	:	Searching for PS90 ...
+2025-11-21 20:28:48,405	autoHM:	(DEBUG)	:		Checking ...COM8
+2025-11-21 20:28:48,596	autoHM:	(DEBUG)	:		PS90 found at COM8
+2025-11-21 20:28:48,596	autoHM:	(INFO)	:		Connected to COM8.
+2025-11-21 20:35:58,943	autoHM:	(INFO)	:	--- Init ---
+2025-11-21 20:35:59,185	autoHM:	(INFO)	:	Searching for PS90 ...
+2025-11-21 20:35:59,201	autoHM:	(DEBUG)	:		Checking ...COM8
+2025-11-21 20:35:59,387	autoHM:	(DEBUG)	:		PS90 found at COM8
+2025-11-21 20:35:59,387	autoHM:	(INFO)	:		Connected to COM8.
+2025-11-21 20:42:42,749	autoHM:	(INFO)	:	--- Init ---
+2025-11-21 20:42:42,999	autoHM:	(INFO)	:	Searching for PS90 ...
+2025-11-21 20:42:43,017	autoHM:	(DEBUG)	:		Checking ...COM8
+2025-11-21 20:42:43,219	autoHM:	(DEBUG)	:		PS90 found at COM8
+2025-11-21 20:42:43,219	autoHM:	(INFO)	:		Connected to COM8.
+2025-11-21 20:44:24,391	autoHM:	(INFO)	:	--- Init ---
+2025-11-21 20:44:24,639	autoHM:	(INFO)	:	Searching for PS90 ...
+2025-11-21 20:44:24,655	autoHM:	(DEBUG)	:		Checking ...COM8
+2025-11-21 20:44:24,842	autoHM:	(DEBUG)	:		PS90 found at COM8
+2025-11-21 20:44:24,842	autoHM:	(INFO)	:		Connected to COM8.
+2025-11-21 20:49:38,833	autoHM:	(INFO)	:	--- Init ---
+2025-11-21 20:49:39,079	autoHM:	(INFO)	:	Searching for PS90 ...
+2025-11-21 20:49:39,096	autoHM:	(DEBUG)	:		Checking ...COM8
+2025-11-21 20:49:39,299	autoHM:	(DEBUG)	:		PS90 found at COM8
+2025-11-21 20:49:39,299	autoHM:	(INFO)	:		Connected to COM8.
+2025-11-21 20:53:28,147	autoHM:	(INFO)	:	--- Init ---
+2025-11-21 20:53:28,395	autoHM:	(INFO)	:	Searching for PS90 ...
+2025-11-21 20:53:28,411	autoHM:	(DEBUG)	:		Checking ...COM8
+2025-11-21 20:53:28,600	autoHM:	(DEBUG)	:		PS90 found at COM8
+2025-11-21 20:53:28,600	autoHM:	(INFO)	:		Connected to COM8.
+2025-11-21 21:06:20,582	autoHM:	(INFO)	:	--- Init ---
+2025-11-21 21:06:20,830	autoHM:	(INFO)	:	Searching for PS90 ...
+2025-11-21 21:06:20,851	autoHM:	(DEBUG)	:		Checking ...COM8
+2025-11-21 21:06:21,035	autoHM:	(DEBUG)	:		PS90 found at COM8
+2025-11-21 21:06:21,035	autoHM:	(INFO)	:		Connected to COM8.
+2025-11-21 21:09:13,622	autoHM:	(INFO)	:	--- Init ---
+2025-11-21 21:09:13,858	autoHM:	(INFO)	:	Searching for PS90 ...
+2025-11-21 21:09:13,875	autoHM:	(DEBUG)	:		Checking ...COM8
+2025-11-21 21:09:14,068	autoHM:	(DEBUG)	:		PS90 found at COM8
+2025-11-21 21:09:14,068	autoHM:	(INFO)	:		Connected to COM8.
+2025-11-21 22:43:40,796	autoHM:	(INFO)	:	--- Init ---
+2025-11-21 22:43:41,081	autoHM:	(INFO)	:	Searching for PS90 ...
+2025-11-21 22:43:41,098	autoHM:	(DEBUG)	:		Checking ...COM8
+2025-11-21 22:43:41,282	autoHM:	(DEBUG)	:		PS90 found at COM8
+2025-11-21 22:43:41,282	autoHM:	(INFO)	:		Connected to COM8.
